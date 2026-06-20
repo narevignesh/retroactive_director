@@ -1,0 +1,43 @@
+# ─── Core Framework ───────────────────────────────────────────────────
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.1
+python-multipart>=0.0.9
+python-dotenv>=1.0.0
+sse-starlette>=1.6.5
+
+# ─── Speech Recognition ───────────────────────────────────────────────
+faster-whisper>=1.0.1
+
+# ─── Speaker Diarization ──────────────────────────────────────────────
+pyannote.audio>=3.1.1
+
+# ─── Voice Cloning (F5-TTS / Indic-F5) ───────────────────────────────
+f5-tts>=1.0.0
+
+# ─── PyTorch (CPU + optional CUDA) ───────────────────────────────────
+torch>=2.2.0
+torchvision>=0.17.0
+torchaudio>=2.2.0
+
+# ─── Audio Processing ─────────────────────────────────────────────────
+numpy==1.26.4
+soundfile>=0.12.1
+librosa==0.9.1
+scipy>=1.11.0
+pydub>=0.25.1
+
+# ─── Video Processing ─────────────────────────────────────────────────
+opencv-python>=4.9.0
+
+# ─── Utilities ────────────────────────────────────────────────────────
+tqdm>=4.66.0
+pyyaml>=6.0.1
+requests>=2.31.0
+huggingface-hub>=0.21.0
+cached-path>=1.6.0
+
+# ─── Frontend ─────────────────────────────────────────────────────────
+streamlit>=1.32.0
+pandas>=2.0.0

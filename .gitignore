@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Models & checkpoints (large binary files)
+backend/models/*.pth
+backend/models/*.pt
+backend/models/*.safetensors
+backend/models/checkpoints*/
+backend/models/CosyVoice/
+
+# Working directories (auto-created at runtime)
+backend/temp/
+backend/outputs/
+backend/processed/
+
+# Video files (test assets)
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
